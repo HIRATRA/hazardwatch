@@ -5,6 +5,7 @@ import { LogoMark } from "@/components/brand/logo";
 import { Reveal } from "@/components/motion/reveal";
 
 const AUTHOR_GITHUB = "https://github.com/HIRATRA";
+const AUTHOR_PORTFOLIO = "https://hiratra.danarson.com/";
 const AUTHOR_EMAIL = "hiratradanarson@gmail.com";
 const REPOSITORY = "https://github.com/HIRATRA/hazardwatch";
 
@@ -63,7 +64,8 @@ export function SiteFooter() {
           <p className="text-muted">
             Designed &amp; Built by{" "}
             <a
-              href={AUTHOR_GITHUB}
+              href={AUTHOR_PORTFOLIO}
+              rel="author"
               className="text-neutral-100 underline decoration-white/25 underline-offset-4 transition-colors hover:decoration-current"
             >
               Hiratra Danarson

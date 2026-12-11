@@ -265,7 +265,7 @@ docs/
 
 ## Credits
 
-Designed & Built by [Hiratra Danarson](https://github.com/HIRATRA).
+Designed & Built by [Hiratra Danarson](https://hiratra.danarson.com/).
 
 Events from [USGS](https://www.usgs.gov/), [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/)
 and [GDACS](https://www.gdacs.org/). Imagery from NASA's Global Imagery
